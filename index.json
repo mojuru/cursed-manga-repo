@@ -13,13 +13,13 @@
         "name": "E-Hentai",
         "packageName": "eu.kanade.tachiyomi.extension.all.ehentai",
         "resources": {
-          "apkUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/21c6978/tachiyomi-all.ehentai-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/cursed-manga-extensions@main/src/all/ehentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/21c6978/tachiyomi-all.ehentai-v1.6.2.jar"
+          "apkUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/7430784/tachiyomi-all.ehentai-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/cursed-manga-extensions@main/src/all/ehentai/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/7430784/tachiyomi-all.ehentai-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -130,13 +130,13 @@
         "name": "Hitomi",
         "packageName": "eu.kanade.tachiyomi.extension.all.hitomi",
         "resources": {
-          "apkUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/21c6978/tachiyomi-all.hitomi-v1.6.44.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/cursed-manga-extensions@main/src/all/hitomi/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/21c6978/tachiyomi-all.hitomi-v1.6.44.jar"
+          "apkUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/7430784/tachiyomi-all.hitomi-v1.6.45.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/cursed-manga-extensions@main/src/all/hitomi/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/7430784/tachiyomi-all.hitomi-v1.6.45.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106044",
-        "versionName": "1.6.44",
+        "versionCode": "106045",
+        "versionName": "1.6.45",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -301,13 +301,13 @@
         "name": "NHentai",
         "packageName": "eu.kanade.tachiyomi.extension.all.nhentai",
         "resources": {
-          "apkUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/21c6978/tachiyomi-all.nhentai-v1.6.2.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/cursed-manga-extensions@main/src/all/nhentai/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/21c6978/tachiyomi-all.nhentai-v1.6.2.jar"
+          "apkUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/7430784/tachiyomi-all.nhentai-v1.6.3.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/cursed-manga-extensions@main/src/all/nhentai/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/7430784/tachiyomi-all.nhentai-v1.6.3.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106002",
-        "versionName": "1.6.2",
+        "versionCode": "106003",
+        "versionName": "1.6.3",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -340,13 +340,13 @@
         "name": "Pururin",
         "packageName": "eu.kanade.tachiyomi.extension.all.pururin",
         "resources": {
-          "apkUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/21c6978/tachiyomi-all.pururin-v1.6.3.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/cursed-manga-extensions@main/src/all/pururin/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/21c6978/tachiyomi-all.pururin-v1.6.3.jar"
+          "apkUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/7430784/tachiyomi-all.pururin-v1.6.4.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/cursed-manga-extensions@main/src/all/pururin/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/7430784/tachiyomi-all.pururin-v1.6.4.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106003",
-        "versionName": "1.6.3",
+        "versionCode": "106004",
+        "versionName": "1.6.4",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -373,13 +373,13 @@
         "name": "Hentai20",
         "packageName": "eu.kanade.tachiyomi.extension.en.hentai20",
         "resources": {
-          "apkUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/21c6978/tachiyomi-en.hentai20-v1.6.12.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/cursed-manga-extensions@main/src/en/hentai20/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/21c6978/tachiyomi-en.hentai20-v1.6.12.jar"
+          "apkUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/7430784/tachiyomi-en.hentai20-v1.6.13.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/cursed-manga-extensions@main/src/en/hentai20/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/7430784/tachiyomi-en.hentai20-v1.6.13.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106012",
-        "versionName": "1.6.12",
+        "versionCode": "106013",
+        "versionName": "1.6.13",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
@@ -394,13 +394,13 @@
         "name": "Hentai2Read",
         "packageName": "eu.kanade.tachiyomi.extension.en.hentai2read",
         "resources": {
-          "apkUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/21c6978/tachiyomi-en.hentai2read-v1.6.23.apk",
-          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/cursed-manga-extensions@main/src/en/hentai2read/res/mipmap-xhdpi/ic_launcher.png",
-          "jarUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/21c6978/tachiyomi-en.hentai2read-v1.6.23.jar"
+          "apkUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/7430784/tachiyomi-en.hentai2read-v1.6.24.apk",
+          "iconUrl": "https://cdn.jsdelivr.net/gh/yuzono/cursed-manga-extensions@main/src/en/hentai2read/res/mipmap-xxxhdpi/ic_launcher.png",
+          "jarUrl": "https://github.com/yuzono/cursed-manga-repo/releases/download/7430784/tachiyomi-en.hentai2read-v1.6.24.jar"
         },
         "extensionLib": "1.6",
-        "versionCode": "106023",
-        "versionName": "1.6.23",
+        "versionCode": "106024",
+        "versionName": "1.6.24",
         "contentWarning": "CONTENT_WARNING_NSFW",
         "sources": [
           {
